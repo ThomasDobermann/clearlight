@@ -115,6 +115,7 @@
       "tess"
     ],
     "pin": 10,
+    "tessOrder": 3,
     "itunesId": 1785985202
   },
   {
@@ -415,6 +416,7 @@
     "engineers": [
       "tess"
     ],
+    "tessOrder": 2,
     "itunesId": 1755766269
   },
   {
@@ -455,5 +457,1605 @@
     ],
     "spotifyUrl": "https://open.spotify.com/album/5TkaDC4mYSLBvdG6UrIB0v",
     "itunesId": 1563957170
+  },
+  {
+    "artist": "Bennett Coast",
+    "album": "Fashion For The Mourning",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 1,
+    "itunesId": 1834995772
+  },
+  {
+    "artist": "Sure Sure",
+    "album": "Soft Landing",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 4,
+    "itunesId": 1882388028
+  },
+  {
+    "artist": "Ashley Singh",
+    "album": "Where Are You Tonight?",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 5,
+    "itunesId": 1893044670
+  },
+  {
+    "artist": "Sun June",
+    "album": "Bad Dream Jaguar",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 6,
+    "itunesId": 1697398063
+  },
+  {
+    "artist": "Kathryn Gallagher",
+    "album": "All Good Men",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 7,
+    "itunesId": 6778148154
+  },
+  {
+    "artist": "Kathryn Gallagher",
+    "album": "Are You Up Yet?",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 8,
+    "itunesId": 6821216665
+  },
+  {
+    "artist": "Rosie Carney",
+    "album": "Doomsday...Don't Leave Me Here",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 9,
+    "itunesId": 1838571277
+  },
+  {
+    "artist": "Sophie Cates",
+    "album": "SUPERNOVA",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 10,
+    "itunesId": 1734786995
+  },
+  {
+    "artist": "Transviolet",
+    "album": "BIG MAD",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 11,
+    "itunesId": 1894977837
+  },
+  {
+    "artist": "ViRG",
+    "album": "Why Not Destroy This",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 13,
+    "itunesId": 6823127499
+  },
+  {
+    "artist": "Wild Party",
+    "album": "Cheeky Giants",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 14,
+    "itunesId": 1810813539
+  },
+  {
+    "artist": "Scott Ballew",
+    "album": "Paradiso",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 15,
+    "itunesId": 1832515412
+  },
+  {
+    "artist": "Trousdale",
+    "album": "Out Of My Mind",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 16,
+    "itunesId": 1752733313
+  },
+  {
+    "artist": "Bennett Coast",
+    "album": "Where Are You Going?",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 17,
+    "itunesId": 1692218882
+  },
+  {
+    "artist": "Cauley",
+    "album": "i saw the sky open up",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 19,
+    "itunesId": 1894684593
+  },
+  {
+    "artist": "Harry Hudson",
+    "album": "A Deer in Headlights",
+    "year": 2022,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 20,
+    "itunesId": 1629133918
+  },
+  {
+    "artist": "Vincint ft. Betty Who",
+    "album": "Love Me Tonight",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 21,
+    "itunesId": 1750711653
+  },
+  {
+    "artist": "Vincint ft. Adam Lambert",
+    "album": "Another Lover",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 22,
+    "itunesId": 1744224635
+  },
+  {
+    "artist": "Ashley Singh",
+    "album": "so you just broke up.",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 23,
+    "itunesId": 1893044547
+  },
+  {
+    "artist": "Ryn Weaver",
+    "album": "Rorschach Baby",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 24,
+    "itunesId": 1829301115
+  },
+  {
+    "artist": "Bunny Lowe",
+    "album": "Altar",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 25,
+    "itunesId": 1814338319
+  },
+  {
+    "artist": "Bunny Lowe",
+    "album": "Demigod",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 26,
+    "itunesId": 6806128479
+  },
+  {
+    "artist": "RF Shannon",
+    "album": "Red Swan in Palmetto",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 27,
+    "itunesId": 1681909837
+  },
+  {
+    "artist": "Andi",
+    "album": "The View",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 28,
+    "itunesId": 1774012410
+  },
+  {
+    "artist": "Elizabeth Woolf",
+    "album": "THE MUSH",
+    "year": 2026,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 29,
+    "itunesId": 1828695462
+  },
+  {
+    "artist": "Spritely",
+    "album": "Life's Not A Novel (but I sure want it to be)",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 30,
+    "itunesId": 1779831059
+  },
+  {
+    "artist": "Alexa Cappelli",
+    "album": "The Process of Elimination",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 31,
+    "itunesId": 1795769406
+  },
+  {
+    "artist": "Maudlin Strangers",
+    "album": "Overdose (Redux)",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 32,
+    "itunesId": 1793156260
+  },
+  {
+    "artist": "Kayla DiVenere",
+    "album": "Right Where I Left You",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 34,
+    "itunesId": 1822544810
+  },
+  {
+    "artist": "Bennett Coast",
+    "album": "40 Hour Drive",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 36,
+    "itunesId": 1757021794
+  },
+  {
+    "artist": "Bennett Coast",
+    "album": "Pretender",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 37,
+    "itunesId": 1732356506
+  },
+  {
+    "artist": "Cami Petyn",
+    "album": "Junkyard Superstar",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 39,
+    "itunesId": 1714841766
+  },
+  {
+    "artist": "Charlie Oriain",
+    "album": "Sinking Not Swimming",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 40,
+    "itunesId": 1756200267
+  },
+  {
+    "artist": "Ella Vos",
+    "album": "Dress Up Song",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 41,
+    "itunesId": 1737511231
+  },
+  {
+    "artist": "FLAVIA",
+    "album": "Wide Awake",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 43,
+    "itunesId": 1760475511
+  },
+  {
+    "artist": "Galloway",
+    "album": "Attention",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 44,
+    "itunesId": 6786266078
+  },
+  {
+    "artist": "Charlie Oriain",
+    "album": "Homesick",
+    "year": 2022,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 45,
+    "itunesId": 1756203677
+  },
+  {
+    "artist": "Gown",
+    "album": "HIDE AND SEEK",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 46,
+    "itunesId": 1765633793
+  },
+  {
+    "artist": "Gown",
+    "album": "IN YOUR HEAD",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 47,
+    "itunesId": 1729296194
+  },
+  {
+    "artist": "Gown",
+    "album": "HOLLOWED OUT EYES",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 48,
+    "itunesId": 1777055497
+  },
+  {
+    "artist": "HDBeenDope",
+    "album": "It Only Gets Better",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 49,
+    "itunesId": 1807619664
+  },
+  {
+    "artist": "James TW",
+    "album": "Where Did Our Love Go",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 50,
+    "itunesId": 1805542302
+  },
+  {
+    "artist": "Jordi",
+    "album": "Just A Friend",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 51,
+    "itunesId": 1701806693
+  },
+  {
+    "artist": "Jordi",
+    "album": "My Problem",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 52,
+    "itunesId": 1711085902
+  },
+  {
+    "artist": "King Kyote",
+    "album": "King Kyote",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 53,
+    "itunesId": 1833576513
+  },
+  {
+    "artist": "Kayla DiVenere",
+    "album": "Date Myself",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 54,
+    "itunesId": 1708217938
+  },
+  {
+    "artist": "Kayla DiVenere",
+    "album": "Small Talk",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 55,
+    "itunesId": 1729705271
+  },
+  {
+    "artist": "Mackin Carroll",
+    "album": "Learning How to Swim",
+    "year": 2021,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 58,
+    "itunesId": 1594300955
+  },
+  {
+    "artist": "Marti Perramon",
+    "album": "Conversations For Dreamers",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 59,
+    "itunesId": 1731836329
+  },
+  {
+    "artist": "Matilda Marigolds",
+    "album": "MOSQUITO",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 60,
+    "itunesId": 1790837787
+  },
+  {
+    "artist": "Matilda Marigolds",
+    "album": "Hatchet",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 61,
+    "itunesId": 1761714666
+  },
+  {
+    "artist": "McCall",
+    "album": "...to be a dream...",
+    "year": 2022,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 62,
+    "itunesId": 6789559711
+  },
+  {
+    "artist": "McCall",
+    "album": "Sunlight",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 63,
+    "itunesId": 1680002899
+  },
+  {
+    "artist": "McCall",
+    "album": "Hesitate",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 64,
+    "itunesId": 1796928350
+  },
+  {
+    "artist": "Peter Stone",
+    "album": "Altar",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 65,
+    "itunesId": 1755568287
+  },
+  {
+    "artist": "PHIA",
+    "album": "French Riviera",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 66,
+    "itunesId": 1753117886
+  },
+  {
+    "artist": "Saige Davis",
+    "album": "Think Of You Again",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 67,
+    "itunesId": 1870566154
+  },
+  {
+    "artist": "Saige Davis",
+    "album": "Open Road",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 68,
+    "itunesId": 1753136818
+  },
+  {
+    "artist": "Sam Caldwell",
+    "album": "wanderlust",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 69,
+    "itunesId": 1754254481
+  },
+  {
+    "artist": "Spritely",
+    "album": "Turning Time",
+    "year": 2022,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 70,
+    "itunesId": 1607465991
+  },
+  {
+    "artist": "Spritely",
+    "album": "Prequel",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 71,
+    "itunesId": 1779834108
+  },
+  {
+    "artist": "Spritely",
+    "album": "He's An Alien!",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 72,
+    "itunesId": 1779831929
+  },
+  {
+    "artist": "Story Slaughter",
+    "album": "Good Wife",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 73,
+    "itunesId": 1771099519
+  },
+  {
+    "artist": "The Main Squeeze",
+    "album": "Panorama",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 74,
+    "itunesId": 1784590513
+  },
+  {
+    "artist": "Thulani",
+    "album": "THU.",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 75,
+    "itunesId": 1718919635
+  },
+  {
+    "artist": "Virg",
+    "album": "Weeks",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 76,
+    "itunesId": 1664336845
+  },
+  {
+    "artist": "Yasmin Hass",
+    "album": "Cleo",
+    "year": 2023,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 77,
+    "itunesId": 1704852000
+  },
+  {
+    "artist": "Yasmin Hass",
+    "album": "Won't Hold My Breath",
+    "year": 2024,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 78,
+    "itunesId": 1752702780
+  },
+  {
+    "artist": "Yasmin Hass",
+    "album": "Same Mistake",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 79,
+    "itunesId": 1791097431
+  },
+  {
+    "artist": "Transviolet",
+    "album": "White Bikini",
+    "year": 2025,
+    "engineers": [
+      "tess"
+    ],
+    "tessOrder": 80,
+    "itunesId": 1819767304
+  },
+  {
+    "artist": "Kristiane",
+    "album": "I Miss Myself, Sometimes",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1896369637
+  },
+  {
+    "artist": "Indochine",
+    "album": "Victoria",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 6804681889
+  },
+  {
+    "artist": "Mustard Service",
+    "album": "Paradise",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 6788707506
+  },
+  {
+    "artist": "Jim Lang",
+    "album": "Lil' Blue Hat",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1606701856
+  },
+  {
+    "artist": "Akin to Fire",
+    "album": "Now Playing",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 6780042497
+  },
+  {
+    "artist": "Moby & Jacob Lusk",
+    "album": "When It's Cold I'd Like To Die",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1862763731
+  },
+  {
+    "artist": "Moby",
+    "album": "Future Quiet",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1862843366
+  },
+  {
+    "artist": "Rebecca Black",
+    "album": "Age Of The Exhibitionist",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 6783569945
+  },
+  {
+    "artist": "Ella Red",
+    "album": "It's Not Real",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1833089050
+  },
+  {
+    "artist": "Yonaka",
+    "album": "Until You're Satisfied",
+    "year": 2026,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1845077092
+  },
+  {
+    "artist": "Simone Sello",
+    "album": "Big Dipper Horse Ride",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1819879301
+  },
+  {
+    "artist": "Buttertones",
+    "album": "American Brunch",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1667507298
+  },
+  {
+    "artist": "Lio",
+    "album": "Geoid Party In The Sky",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1847863812
+  },
+  {
+    "artist": "Jem And The Holograms",
+    "album": "Jem And The Holograms",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1818290239
+  },
+  {
+    "artist": "The Paradox",
+    "album": "NSFW",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1833387791
+  },
+  {
+    "artist": "Rebecca Black",
+    "album": "Salvation",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1782159448
+  },
+  {
+    "artist": "Indochine",
+    "album": "L'amour Fou",
+    "year": 2025,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1810296993
+  },
+  {
+    "artist": "The Effect",
+    "album": "The Effect EP",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 150088175
+  },
+  {
+    "artist": "Rebecca Black",
+    "album": "Trust!",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1770132506
+  },
+  {
+    "artist": "The Effect",
+    "album": "The Effect",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1776630656
+  },
+  {
+    "artist": "Ximena Sariñana",
+    "album": "ALV",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1756775366
+  },
+  {
+    "artist": "Wilderado",
+    "album": "Talker",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1749600765
+  },
+  {
+    "artist": "Kate Clover",
+    "album": "The Apocalypse Dream",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1735443304
+  },
+  {
+    "artist": "Omar Sosa",
+    "album": "Omar Sosa's 88 Well-Tuned Drums",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1768323887
+  },
+  {
+    "artist": "London Grammar",
+    "album": "The Greatest Love",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1736170738
+  },
+  {
+    "artist": "That Woman",
+    "album": "Find Joy",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1749318778
+  },
+  {
+    "artist": "Rag'n'Bone Man",
+    "album": "What Do You Believe In?",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1752846598
+  },
+  {
+    "artist": "Trousdale",
+    "album": "Out Of My Mind",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1752733313
+  },
+  {
+    "artist": "Mark Ambor",
+    "album": "Rockwood",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1752950310
+  },
+  {
+    "artist": "Thief",
+    "album": "Bleed, Memory",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1727299501
+  },
+  {
+    "artist": "Liam Gallagher, John Squire",
+    "album": "Just Another Rainbow",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1720387283
+  },
+  {
+    "artist": "Indochine",
+    "album": "Babel Babel",
+    "year": 2024,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1755547508
+  },
+  {
+    "artist": "Binki",
+    "album": "Hotel Window",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1896370501
+  },
+  {
+    "artist": "Adèle Castillon",
+    "album": "Rêve",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1679319726
+  },
+  {
+    "artist": "Louise",
+    "album": "High Hopes",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1679012593
+  },
+  {
+    "artist": "Slayyyter",
+    "album": "Out Of Time",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1895050368
+  },
+  {
+    "artist": "Donna Missal",
+    "album": "Flicker",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1675564103
+  },
+  {
+    "artist": "Adèle Castillon",
+    "album": "Plaisir Risque Dépendance",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1708076786
+  },
+  {
+    "artist": "Louise",
+    "album": "Super Magic : Mixes",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1710783912
+  },
+  {
+    "artist": "FFF",
+    "album": "I Scream",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1709689088
+  },
+  {
+    "artist": "Lukather*",
+    "album": "Bridges",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1677335973
+  },
+  {
+    "artist": "Tom Heyman",
+    "album": "24th Street Blues",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1696491046
+  },
+  {
+    "artist": "Black Honey",
+    "album": "A Fistful Of Peaches",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1633687343
+  },
+  {
+    "artist": "Rebecca Black",
+    "album": "Let Her Burn",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1663563950
+  },
+  {
+    "artist": "Take That",
+    "album": "Windows",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1709040995
+  },
+  {
+    "artist": "Baby Queen",
+    "album": "Quarter Life Crisis",
+    "year": 2023,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1706506943
+  },
+  {
+    "artist": "Lowes",
+    "album": "Late Night Visions",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1603440676
+  },
+  {
+    "artist": "Lowes",
+    "album": "Love To Give",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1610611053
+  },
+  {
+    "artist": "Louie Elser",
+    "album": "Video Star",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1607619038
+  },
+  {
+    "artist": "Sigrid",
+    "album": "It Gets Dark",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1613836964
+  },
+  {
+    "artist": "Power Wolves",
+    "album": "The Cure For Sleep",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1621877430
+  },
+  {
+    "artist": "Louise",
+    "album": "Super Magic",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1651433058
+  },
+  {
+    "artist": "Jake Hays",
+    "album": "All I've Got To Say",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1648419821
+  },
+  {
+    "artist": "Mike Coykendall",
+    "album": "The Dirt And The Dust",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1584219246
+  },
+  {
+    "artist": "Unfortunately Steven",
+    "album": "Groovy Avocado Disco",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1618417329
+  },
+  {
+    "artist": "Tauren Wells",
+    "album": "Joy In The Morning",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1616545265
+  },
+  {
+    "artist": "Sarah Bethe Nelson",
+    "album": "Mental Picture",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1625728971
+  },
+  {
+    "artist": "Röyksopp",
+    "album": "Profound Mysteries",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1604936844
+  },
+  {
+    "artist": "Lindsey Stirling",
+    "album": "Snow Waltz",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1779339998
+  },
+  {
+    "artist": "Sigrid",
+    "album": "How To Let Go",
+    "year": 2022,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1611061061
+  },
+  {
+    "artist": "Slayyyter",
+    "album": "Troubled Paradise",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1895050290
+  },
+  {
+    "artist": "Slayyyter",
+    "album": "Over This!",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1895050431
+  },
+  {
+    "artist": "Baby Queen",
+    "album": "Raw Thoughts",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1553754019
+  },
+  {
+    "artist": "LEADR",
+    "album": "I'm Alright",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1574543196
+  },
+  {
+    "artist": "Ali Coyle",
+    "album": "Songs For My Therapist",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1560249083
+  },
+  {
+    "artist": "Early Internet",
+    "album": "You're Just In Time To Miss Everything",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1585551551
+  },
+  {
+    "artist": "LEADR",
+    "album": "Hi, I'm Human",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1556500682
+  },
+  {
+    "artist": "Jake Hays",
+    "album": "OVERCOMPLICATED",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1541258327
+  },
+  {
+    "artist": "Claire Rosinkranz",
+    "album": "6 Of A Billion",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1574044397
+  },
+  {
+    "artist": "蔡健雅*",
+    "album": "Depart",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1579622726
+  },
+  {
+    "artist": "Aquilo",
+    "album": "A Safe Place To Be",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1571715615
+  },
+  {
+    "artist": "Sigrid",
+    "album": "Burning Bridges",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1583732075
+  },
+  {
+    "artist": "Sigrid",
+    "album": "Mirror",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1570792395
+  },
+  {
+    "artist": "Baby Queen",
+    "album": "The Yearbook",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1582799858
+  },
+  {
+    "artist": "Angèle",
+    "album": "Nonante-Cinq",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1671606871
+  },
+  {
+    "artist": "Hans Zimmer",
+    "album": "No Time To Die (Original Motion Picture Soundtrack)",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1533265529
+  },
+  {
+    "artist": "Bo Burnham",
+    "album": "Inside (The Songs)",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1626303827
+  },
+  {
+    "artist": "Ashnikko",
+    "album": "Demidevil",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1527423122
+  },
+  {
+    "artist": "Binki",
+    "album": "Motor Function",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1896369766
+  },
+  {
+    "artist": "Yonaka",
+    "album": "Seize The Power",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1555821832
+  },
+  {
+    "artist": "Del Water Gap",
+    "album": "Del Water Gap",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1892107754
+  },
+  {
+    "artist": "Nessa Barrett",
+    "album": "I Hope Ur Miserable Until Ur Dead",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1586648963
+  },
+  {
+    "artist": "Billie Eilish",
+    "album": "Happier Than Ever",
+    "year": 2021,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1564530526
+  },
+  {
+    "artist": "Heather Youmans",
+    "album": "Shine",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1531585064
+  },
+  {
+    "artist": "Heather Robb",
+    "album": "Mouths To Ears",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1521800353
+  },
+  {
+    "artist": "Wafia",
+    "album": "Good Things",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1529955675
+  },
+  {
+    "artist": "Brian Andres Trio Latino",
+    "album": "Mayan Suite",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1521614169
+  },
+  {
+    "artist": "Pacific Mambo Orchestra",
+    "album": "The III Side",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1493034041
+  },
+  {
+    "artist": "Narducci",
+    "album": "Journey to Los Angeles",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1649996607
+  },
+  {
+    "artist": "contradash",
+    "album": "all-star",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1543489564
+  },
+  {
+    "artist": "Sam Lachow",
+    "album": "Corduroy",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1735272670
+  },
+  {
+    "artist": "Baby Queen",
+    "album": "Medicine",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1526456378
+  },
+  {
+    "artist": "Paleface",
+    "album": "Go Forth",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1491283474
+  },
+  {
+    "artist": "Night Shop",
+    "album": "The Fountain",
+    "year": 2020,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1520065560
+  },
+  {
+    "artist": "Big Search",
+    "album": "Slow Fascination",
+    "year": 2019,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1719838151
+  },
+  {
+    "artist": "Luke Sweeney",
+    "album": "Peace Meal",
+    "year": 2019,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1741226767
+  },
+  {
+    "artist": "Cabanijazz",
+    "album": "Hellasonic",
+    "year": 2019,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1531106324
+  },
+  {
+    "artist": "Laveda",
+    "album": "Better Now",
+    "year": 2019,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1494172523
+  },
+  {
+    "artist": "Fink",
+    "album": "Bloom Innocent",
+    "year": 2019,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1498808984
+  },
+  {
+    "artist": "FINNEAS",
+    "album": "Blood Harmony",
+    "year": 2019,
+    "engineers": [
+      "john"
+    ],
+    "itunesId": 1720958343
   }
 ]

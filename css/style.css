@@ -697,3 +697,5 @@ h2.heading {
 @media (min-width: 1280px) {
   .clients-list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
+
+.nowrap { white-space: nowrap; }

@@ -181,13 +181,27 @@ async function initGrid() {
     const matching = entries.filter((e) =>
       filter === 'all' || (e.release.engineers || []).includes(filter));
 
-    // Releases with a "pin" number always lead, in that order.
-    // Everything else shuffles behind them.
-    const pinned = matching
-      .filter((e) => e.release.pin)
-      .sort((a, b) => a.release.pin - b.release.pin);
-    const rest = matching.filter((e) => !e.release.pin);
-    const ordered = pinned.concat(doShuffle ? shuffle(rest) : rest);
+    // Tess's filter follows the running order she set in her own sheet
+    // ("tessOrder"). Anything of hers not on that sheet follows after,
+    // newest first, so nothing is hidden.
+    let ordered;
+    if (filter === 'tess') {
+      const listed = matching
+        .filter((e) => e.release.tessOrder)
+        .sort((a, b) => a.release.tessOrder - b.release.tessOrder);
+      const unlisted = matching
+        .filter((e) => !e.release.tessOrder)
+        .sort((a, b) => (b.release.year || 0) - (a.release.year || 0));
+      ordered = listed.concat(unlisted);
+    } else {
+      // Releases with a "pin" number always lead, in that order.
+      // Everything else shuffles behind them.
+      const pinned = matching
+        .filter((e) => e.release.pin)
+        .sort((a, b) => a.release.pin - b.release.pin);
+      const rest = matching.filter((e) => !e.release.pin);
+      ordered = pinned.concat(doShuffle ? shuffle(rest) : rest);
+    }
 
     entries.forEach((e) => { e.card.style.display = 'none'; });
     ordered.forEach((e, i) => {
